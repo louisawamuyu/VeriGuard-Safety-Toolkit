@@ -1,0 +1,23 @@
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+.env.*
+*.env
+
+# IDE-specific files
+.idea/
+.vscode/
+
+# Datasets - DO NOT UPLOAD LARGE DATA
+clef2022-checkthat-lab/
+fact-check_tweet_dataset/
+
+# Conda environment files
+condaenv.*.requirements.txt
+
+# Any other large files or logs you might create
+*.log
+*.jsonl
